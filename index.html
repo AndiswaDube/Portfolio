@@ -1,0 +1,1062 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Andiswa Dube | Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #e0e0e0;
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: #1e1e1e;
+            padding: 10px 0;
+            text-align: center;
+            z-index: 999;
+        }
+
+            nav a {
+                color: #e0e0e0;
+                text-decoration: none;
+                margin: 0 15px;
+                font-weight: bold;
+                font-size: 1em;
+            }
+
+                nav a:hover {
+                    color: #00bcd4;
+                }
+
+
+        header {
+            position: relative;
+            height: 100vh;
+            background: url('https://cdn.pixabay.com/photo/2018/04/28/16/24/technology-3357605_1280.jpg') center/cover no-repeat;
+            color: #fff;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            z-index: 1;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.65);
+            animation: fadeBg 2s ease forwards;
+        }
+
+        @keyframes fadeBg {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 700px;
+            padding: 20px;
+            animation: fadeUp 1.2s ease forwards;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .typewriter h1 {
+            display: block;
+            white-space: pre-wrap;
+            font-size: 3.2em;
+            font-weight: 700;
+            color: #00bcd4;
+            text-shadow: 0 0 10px #00bcd4;
+            border-right: none;
+            overflow: hidden;
+        }
+
+        @keyframes blink {
+            50% {
+                opacity: 0;
+            }
+        }
+
+
+        @keyframes typing {
+            from {
+                width: 0
+            }
+
+            to {
+                width: 100%
+            }
+        }
+
+        @keyframes blink {
+            50% {
+                opacity: 0;
+            }
+        }
+
+
+        .sub-info .line {
+            opacity: 0;
+            transform: translateY(10px);
+            animation: fadeLine 0.8s ease forwards;
+        }
+
+            .sub-info .line:nth-child(1) {
+                animation-delay: 3s;
+            }
+
+            .sub-info .line:nth-child(2) {
+                animation-delay: 3.4s;
+            }
+
+            .sub-info .line:nth-child(3) {
+                animation-delay: 3.8s;
+            }
+
+            .sub-info .line:nth-child(4) {
+                animation-delay: 4.2s;
+            }
+
+        @keyframes fadeLine {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .highlight {
+            color: #00bcd4;
+            font-weight: bold;
+        }
+
+        .explore-btn {
+            margin-top: 30px;
+            padding: 10px 22px;
+            font-size: 1.1em;
+            background: linear-gradient(90deg, #00bcd4, #00acc1);
+            border-radius: 30px;
+            color: #121212;
+            text-decoration: none;
+            display: inline-block;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+            .explore-btn:hover {
+                transform: scale(1.1);
+                box-shadow: 0 0 20px #00bcd4;
+            }
+
+
+        header::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: inherit;
+            background-size: cover;
+            z-index: 0;
+            animation: zoomBg 30s ease-in-out infinite alternate;
+            transform: scale(1.05);
+            filter: blur(2px);
+        }
+
+
+        @keyframes zoomBg {
+            from {
+                transform: scale(1);
+            }
+
+            to {
+                transform: scale(1.1);
+            }
+        }
+
+
+        section {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 60px 20px 0;
+        }
+
+        h2 {
+            color: #00bcd4;
+            border-bottom: 1px solid #333;
+            padding-bottom: 5px;
+        }
+
+        .skill-category {
+            margin-top: 20px;
+        }
+
+            .skill-category h3 {
+                color: #00bcd4;
+                margin-bottom: 10px;
+                font-size: 1.2em;
+            }
+
+        .skills span {
+            display: inline-block;
+            background: #1e1e1e;
+            padding: 6px 12px;
+            margin: 5px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            color: #e0e0e0;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 0px transparent;
+        }
+
+
+            .skills span:hover {
+                background: #00bcd4;
+                color: #121212;
+                transform: scale(1.15);
+                box-shadow: 0 0 15px #00bcd4, 0 0 30px #00acc1;
+                cursor: pointer;
+            }
+
+            .skills span::after {
+                content: attr(data-stars);
+                position: absolute;
+                top: -28px;
+                left: 50%;
+                transform: translateX(-50%);
+                background: #00bcd4;
+                color: #121212;
+                padding: 3px 8px;
+                border-radius: 10px;
+                font-size: 0.8em;
+                opacity: 0;
+                transition: opacity 0.3s ease;
+            }
+
+            .skills span:hover::after {
+                opacity: 1;
+            }
+
+
+
+        .project {
+            background: #1e1e1e;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+            .project a {
+                color: #00bcd4;
+                text-decoration: none;
+            }
+
+        .projects-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            align-items: center;
+        }
+
+        .project-card {
+            display: flex;
+            flex-direction: row;
+            width: 100%;
+            height: 270px;
+            background: #1e1e1e;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+            transition: transform 0.3s;
+        }
+
+            .project-card:hover {
+                transform: translateY(-5px);
+            }
+
+        .project-slideshow {
+            width: 50%;
+            flex-shrink: 0;
+        }
+
+            .project-slideshow img {
+                width: 100%;
+                height: 100%;
+                display: block;
+            }
+
+            .project-slideshow .dots {
+                position: absolute;
+                bottom: 10px;
+                left: 50%;
+                transform: translateX(-50%);
+                display: flex;
+                gap: 6px;
+            }
+
+            .project-slideshow .dot {
+                width: 10px;
+                height: 10px;
+                border-radius: 50%;
+                background: rgba(255,255,255,0.5);
+                cursor: pointer;
+                transition: background 0.3s;
+            }
+
+                .project-slideshow .dot.active {
+                    background: #00bcd4;
+                }
+
+        .project-info {
+            width: 50%;
+            padding: 20px;
+            color: #fff;
+        }
+
+            .project-info h3 {
+                margin-top: 0;
+                color: #00bcd4;
+            }
+
+            .project-info p {
+                margin: 10px 0;
+                font-size: 0.95em;
+                line-height: 1.4;
+            }
+
+            .project-info .btn {
+                margin-top: 10px;
+            }
+
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9em;
+            color: #888;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 8px 16px;
+            background: #00bcd4;
+            color: #121212;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .about-container {
+            margin-top: 20px;
+        }
+
+        .profile-pic {
+            float: left;
+            width: 200px;
+            height: 220px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #00bcd4;
+            box-shadow: 0 0 15px #00bcd4, 0 0 30px #00bcd4;
+            margin-right: 20px;
+            margin-bottom: 10px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+            .profile-pic:hover {
+                transform: scale(1.05);
+                box-shadow: 0 0 25px #00bcd4, 0 0 50px #00bcd4;
+            }
+
+        .about-text {
+            line-height: 1.6;
+        }
+
+        @media screen and (max-width: 768px) {
+            .profile-pic {
+                float: none;
+                display: block;
+                margin: 0 auto 20px;
+            }
+        }
+
+        .contact-icons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        
+        .social-btn {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 18px;
+            border-radius: 10px;
+            background: #1e1e1e;
+            color: #e0e0e0;
+            text-decoration: none;
+            font-weight: bold;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+            .social-btn i {
+                font-size: 1.4em;
+            }
+
+
+           
+            .social-btn:hover .contact-text {
+                opacity: 1;
+                transform: translateX(0);
+            }
+
+          
+            .social-btn::before {
+                content: "";
+                position: absolute;
+                top: 0;
+                left: -100%;
+                width: 100%;
+                height: 100%;
+                transform: skewX(-20deg);
+                transition: all 0.5s ease;
+                z-index: 0;
+            }
+
+            .social-btn.email::before {
+                background: #ff5722;
+            }
+
+            .social-btn.whatsapp::before {
+                background: #25d366;
+            }
+
+            .social-btn.linkedin::before {
+                background: #0077b5;
+            }
+
+            .social-btn.github::before {
+                background: #333;
+            }
+
+            .social-btn:hover::before {
+                left: 100%;
+            }
+
+            .social-btn:hover i,
+            .social-btn:hover .contact-text {
+                z-index: 1;
+                color: #ffffff;
+            }
+
+       
+            .social-btn span {
+                position: relative;
+                z-index: 1;
+            }
+
+        .floating-contact {
+            position: fixed;
+            bottom: 70%;
+            right: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            z-index: 1000;
+        }
+
+        
+        .float-btn {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            background-color: #00bcd4;
+            color: #121212;
+            font-size: 1.5em;
+            text-decoration: none;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            transition: all 0.3s ease;
+        }
+
+            .float-btn.email {
+                background-color: #ff5722;
+            }
+
+            .float-btn.whatsapp {
+                background-color: #25d366;
+            }
+
+            .float-btn:hover {
+                transform: scale(1.2) rotate(10deg);
+                box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+            }
+
+        #backToTop {
+            position: fixed;
+            bottom: 30px; 
+            right: 5px; 
+            transform: translateX(-50%);
+            display: none;
+            background: #00bcd4;
+            color: #121212;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-size: 1em;
+            font-weight: bold;
+            cursor: pointer;
+            z-index: 1000;
+            box-shadow: 0 4px 12px rgba(0,188,212,0.5);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+            #backToTop:hover {
+                transform: translateX(-50%) scale(1.05); 
+                box-shadow: 0 6px 20px rgba(0,188,212,0.7);
+            }
+
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 10001;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0,0,0,0.9);
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal-img {
+            max-width: 90%;
+            max-height: 90%;
+            border-radius: 10px;
+            box-shadow: 0 0 20px #00bcd4;
+        }
+
+        .close {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            color: #fff;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+            .close:hover {
+                color: #00bcd4;
+            }
+
+        .modal-dots {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 8px;
+        }
+
+            .modal-dots .dot {
+                width: 12px;
+                height: 12px;
+                border-radius: 50%;
+                background: rgba(255,255,255,0.5);
+                cursor: pointer;
+            }
+
+                .modal-dots .dot.active {
+                    background: #00bcd4;
+                }
+    </style>
+    
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+</head>
+
+
+
+<body>
+
+    <a href="#" id="backToTop" title="Back to top">⬆</a>
+
+    <div id="projectModal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-img" src="" alt="Project Preview">
+        <div class="modal-dots"></div>
+    </div>
+
+
+    <nav>
+        <a href="#home"><i class="fas fa-home"></i> Home</a>
+        <a href="#about"><i class="fas fa-user"></i> About</a>
+        <a href="#skills"><i class="fas fa-tools"></i> Skills</a>
+        <a href="#projects"><i class="fas fa-folder-open"></i> Projects</a>
+        <a href="#contact"><i class="fas fa-envelope"></i> Contact</a>
+    </nav>
+
+    <header id="home">
+        <div class="hero-overlay"></div>
+
+
+        <div class="hero-content">
+            <div class="typewriter">
+                <h1 id="greeting"></h1>
+            </div>
+
+            <div class="sub-info">
+                <p class="line">Final Year Student</p>
+                <p class="line">University of KwaZulu-Natal</p>
+                <p class="line">Bachelor of Science in Computer Science & IT</p>
+                <p class="line">Expected Completion: <span class="highlight">December 2025</span></p>
+            </div>
+
+            <a href="#projects" class="btn explore-btn">Explore My Work <i class="fas fa-arrow-down"></i></a>
+        </div>
+    </header>
+
+
+
+    <section id="about" data-aos="fade-up">
+        <h2>About Me</h2>
+
+        <div class="about-container">
+
+            <img src="Image.png" alt="Andiswa Dube" class="profile-pic">
+
+
+            <p class="about-text">
+                I’m a final-year Computer Science and Information Technology student at the University of KwaZulu-Natal, passionate about building software that feels as good to use as it does to create.
+                I have hands-on experience across the full software development lifecycle, from designing and developing to testing, deploying, and documenting real-world projects.
+                I enjoy turning ideas into clean, functional, and user-centered systems that solve problems creatively.
+                I’m skilled in Java, Python, C++, C#, HTML, and JavaScript, with a growing interest in UI/UX design and data visualization using Power BI.
+                Outside of coding, I love exploring new technologies, learning design principles, and finding ways to merge creativity and logic to bring digital ideas to life.
+            </p>
+        </div>
+    </section>
+
+
+    <section id="skills" data-aos="fade-up">
+        <h2>My Skills</h2>
+
+        <div class="skill-category" data-aos="fade-up">
+            <h3>Programming Languages</h3>
+            <div class="skills">
+                <span data-stars="★★★★★">Java</span>
+                <span data-stars="★★★★☆">C#</span>
+                <span data-stars="★★★★☆">C++</span>
+                <span data-stars="★★★☆☆">Python</span>
+                <span data-stars="★★★★☆">JavaScript / TypeScript</span>
+            </div>
+        </div>
+
+        <div class="skill-category" data-aos="fade-up">
+            <h3>Web & Database Technologies</h3>
+            <div class="skills">
+                <span data-stars="★★★★★">HTML</span>
+                <span data-stars="★★★★★">CSS</span>
+                <span data-stars="★★★★☆">SQL Server</span>
+                <span data-stars="★★★☆☆">React (Front-end Framework)</span>
+            </div>
+        </div>
+
+        <div class="skill-category" data-aos="fade-up">
+            <h3>Development</h3>
+            <div class="skills">
+                <span data-stars="★★★★★">Object-Oriented Programming (OOP)</span>
+                <span data-stars="★★★★☆">Data Structures</span>
+                <span data-stars="★★★★☆">Design Patterns</span>
+                <span data-stars="★★★★☆">Git & GitHub</span>
+                <span data-stars="★★★☆☆">Agile Workflow (Scrum)</span>
+            </div>
+        </div>
+
+        <div class="skill-category" data-aos="fade-up">
+            <h3>Tools</h3>
+            <div class="skills">
+                <span data-stars="★★★★☆">Visual Studio Code</span>
+                <span data-stars="★★★☆☆">IntelliJ IDEA</span>
+                <span data-stars="★★★☆☆">Jupyter Notebook</span>
+                <span data-stars="★★★★☆">Power BI</span>
+            </div>
+        </div>
+
+        <div class="skill-category" data-aos="fade-up">
+            <h3>Soft Skills</h3>
+            <div class="skills">
+                <span data-stars="★★★★★">Communication</span>
+                <span data-stars="★★★★★">Teamwork</span>
+                <span data-stars="★★★★☆">Creative Problem-Solving</span>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="projects">
+        <h2 data-aos="fade-up">Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card" data-aos="fade-up" data-aos-delay="100" data-images="Restaurant Home.jpeg, Restaurant 1.jpeg, Restaurant 2.jpeg, Restaurant 3.jpeg, Restaurant 4.jpeg">
+                <div class="project-slideshow">
+                    <img class="slide-img" src="" alt="Project image">
+                    <div class="dots"></div>
+                </div>
+                <div class="project-info">
+                    <h3>Restaurant Website</h3>
+                    <p>
+                        A responsive web application with separate customer and management modules.
+                        Customers can view menus, make reservations, and select event types, while managers manage content and
+                        receive email notifications of reservations. Emphasizes clean UX/UI design and modular architecture.
+                    </p>
+                    <a href="https://github.com/AndiswaDube/Restaurant_Website" target="_blank" class="btn">View Project</a>
+                </div>
+            </div>
+
+
+
+            <div class="project-card" data-aos="fade-up" data-aos-delay="200" data-images="FrontEnd Home.jpeg, FrontEnd 1.jpeg, FrontEnd 2.jpeg">
+                <div class="project-slideshow">
+                    <img class="slide-img" src="" alt="Project image">
+                    <div class="dots"></div>
+                </div>
+                <div class="project-info">
+                    <h3>Booking App</h3>
+                    <p>
+                        A front-end bus booking system tailored for receptionists to manage walk-in bookings efficiently.
+                        Integrated customer lookup, editable data entry, and real-time bus availability to streamline workflows
+                        and reduce redundancy in the booking process.
+                    </p>
+                    <a href="https://github.com/AndiswaDube/Front-end-system" target="_blank" class="btn">View Project</a>
+                </div>
+            </div>
+
+
+            <div class="project-card" data-aos="fade-up" data-aos-delay="300" data-images="ExtinctionProtocol Home.jpeg, Extinction 1.jpeg, Extinction 2.jpeg">
+                <div class="project-slideshow">
+                    <img class="slide-img" src="" alt="Project image">
+                    <div class="dots"></div>
+                </div>
+                <div class="project-info">
+                    <h3>Quiz Game [Extinction Protocol-Group Project]</h3>
+                    <p>
+                        An interactive, game-based learning experience centered on escaping a dying planet.
+                        Contributed to visual design, animations, and quiz functionality, integrating timers,
+                        challenging questions, and visual cues to enhance engagement and educational value.
+                    </p>
+                    <a href="https://github.com/AndiswaDube/ExtinctionProtocol_GroupProject" target="_blank" class="btn">View Project</a>
+                </div>
+            </div>
+        </div>
+        <p data-aos="fade-up" data-aos-delay="400">
+            <a href="https://github.com/AndiswaDube" class="btn explore-btn">View More</a>
+        </p>
+    </section>
+
+
+    <section id="contact" data-aos="fade-up">
+        <h2>Contact Me</h2>
+        <p>Reach out via email or WhatsApp, or connect through my social profiles.</p>
+
+        <div class="contact-icons">
+            <a href="mailto:andiswadube03@gmail.com" target="_blank" class="social-btn email">
+                <i class="fas fa-envelope"></i>
+                <span class="contact-text">andiswadube03@gmail.com</span>
+            </a>
+            <a href="https://wa.me/27823382770" target="_blank" class="social-btn whatsapp">
+                <i class="fab fa-whatsapp"></i>
+                <span class="contact-text">+27 82 338 2770</span>
+            </a>
+            <a href="http://www.linkedin.com/in/andiswa-dube" target="_blank" class="social-btn linkedin">
+                <i class="fab fa-linkedin"></i>
+                <span class="contact-text">/andiswa-dube</span>
+            </a>
+            <a href="https://github.com/AndiswaDube" target="_blank" class="social-btn github">
+                <i class="fab fa-github"></i>
+                <span class="contact-text">AndiswaDube</span>
+            </a>
+        </div>
+
+        <a class="btn" href="AndiswaDubesCV.docx" download="AndiswaDubesCV.docx">Download CV</a>
+    </section>
+
+
+    <div class="floating-contact">
+        <a href="mailto:andiswadube03@gmail.com" target="_blank" class="float-btn email">
+            <i class="fas fa-envelope"></i>
+        </a>
+        <a href="https://wa.me/27823382770" target="_blank" class="float-btn whatsapp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+
+
+    <footer>
+        &copy; 2025 Andiswa Dube
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const greetingElement = document.getElementById("greeting");
+
+            const hour = new Date().getHours();
+            let greetingTime = "";
+            if (hour >= 5 && hour < 12) {
+                greetingTime = "Good morning";
+            } else if (hour >= 12 && hour < 15) {
+                greetingTime = "Good day";
+            } else if (hour >= 15 && hour < 18) {
+                greetingTime = "Good afternoon";
+            } else {
+                greetingTime = "Good evening";
+            }
+
+            const mottos = [
+                { text: "Aspiring software developer with purpose and precision.", color: "#00bcd4" },
+                { text: "I turn ideas into clean, functional, and impactful software.", color: "#ff5722" },
+                { text: "Driven by curiosity - always learning, building, and improving.", color: "#8bc34a" },
+                { text: "Developing solutions that solve real-world problems.", color: "#e91e63" },
+                { text: "Seeking IT Internship / Entry-Level Software Development Roles.", color: "#4caf50" }
+            ];
+
+
+            const lines = [`${greetingTime},`, "I am Andiswa Dube."];
+
+            let lineIndex = 0;
+            let charIndex = 0;
+            let mottoIndex = 0;
+            const typingSpeed = 100;
+            const linePause = 500;
+
+            function typeLine() {
+                if (lineIndex < lines.length) {
+                    if (charIndex < lines[lineIndex].length) {
+                        const existingLines = greetingElement.innerHTML.split("<br>");
+                        existingLines[lineIndex] = (existingLines[lineIndex] || "") + lines[lineIndex].charAt(charIndex);
+                        greetingElement.innerHTML = existingLines.join("<br>");
+                        charIndex++;
+                        setTimeout(typeLine, typingSpeed);
+                    } else {
+                        lineIndex++;
+                        charIndex = 0;
+                        if (lineIndex < lines.length) {
+                            greetingElement.innerHTML += "<br>";
+                            setTimeout(typeLine, linePause);
+                        } else {
+                            setTimeout(typeMotto, linePause);
+                        }
+                    }
+                }
+            }
+
+            function typeMotto() {
+                greetingElement.innerHTML = `${greetingTime},<br>I am Andiswa Dube.<br>`;
+                const currentMottoObj = mottos[mottoIndex];
+                let currentMotto = currentMottoObj.text;
+                let color = currentMottoObj.color;
+                let charMotto = 0;
+
+                const mottoTyping = () => {
+                    if (charMotto < currentMotto.length) {
+                        greetingElement.innerHTML = `${greetingTime},<br>I am Andiswa Dube.<br>` +
+                            `<span style="font-size: 0.7em; color: ${color};">${currentMotto.substring(0, charMotto + 1)}</span>`;
+                        charMotto++;
+                        setTimeout(mottoTyping, typingSpeed);
+                    } else {
+                        setTimeout(() => {
+                            deleteMotto();
+                        }, 1500);
+                    }
+                };
+
+                const deleteMotto = () => {
+                    if (charMotto > 0) {
+                        greetingElement.innerHTML = `${greetingTime},<br>I am Andiswa Dube.<br>` +
+                            `<span style="font-size: 0.7em; color: ${color};">${currentMotto.substring(0, charMotto - 1)}</span>`;
+                        charMotto--;
+                        setTimeout(deleteMotto, 50);
+                    } else {
+                        mottoIndex = (mottoIndex + 1) % mottos.length;
+                        setTimeout(typeMotto, 200);
+                    }
+                };
+
+                mottoTyping();
+            }
+
+            typeLine();
+        });
+    </script>
+
+    <script>
+        document.querySelectorAll('.project-card').forEach(card => {
+            const slideshow = card.querySelector('.project-slideshow');
+            if (!slideshow || !card.dataset.images) return;
+
+            const images = card.dataset.images.split(',');
+            const slideImg = slideshow.querySelector('.slide-img');
+            const dotsContainer = slideshow.querySelector('.dots');
+            if (!slideImg || !dotsContainer) return;
+            let currentIndex = 0;
+            let interval;
+
+
+            images.forEach((_, i) => {
+                const dot = document.createElement('span');
+                dot.classList.add('dot');
+                if (i === 0) dot.classList.add('active');
+                dot.addEventListener('click', () => {
+                    currentIndex = i;
+                    showSlide();
+                });
+                dotsContainer.appendChild(dot);
+            });
+
+            const dots = dotsContainer.querySelectorAll('.dot');
+
+            function showSlide() {
+                slideImg.src = images[currentIndex].trim();
+                dots.forEach(dot => dot.classList.remove('active'));
+                dots[currentIndex].classList.add('active');
+            }
+
+            showSlide();
+
+            card.addEventListener('mouseenter', () => {
+                interval = setInterval(() => {
+                    currentIndex = (currentIndex + 1) % images.length;
+                    showSlide();
+                }, 2000);
+            });
+
+            card.addEventListener('mouseleave', () => {
+                clearInterval(interval);
+                currentIndex = 0;
+                showSlide();
+            });
+        });
+
+
+    </script>
+
+    <script>
+        const backToTop = document.getElementById("backToTop");
+        window.addEventListener("scroll", () => {
+            if (window.scrollY > 300) {
+                backToTop.style.display = "block";
+            } else {
+                backToTop.style.display = "none";
+            }
+        });
+        backToTop.addEventListener("click", (e) => {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+    </script>
+
+    <script>
+        const modal = document.getElementById("projectModal");
+        const modalImg = modal.querySelector(".modal-img");
+        const modalClose = modal.querySelector(".close");
+        const modalDotsContainer = modal.querySelector(".modal-dots");
+
+        let modalImages = [];
+        let modalIndex = 0;
+        let modalInterval;
+
+        document.querySelectorAll('.project-card').forEach(card => {
+            const slideshowImages = card.dataset.images.split(',').map(img => img.trim());
+
+            card.querySelector('.project-slideshow img').addEventListener('click', () => {
+                modal.style.display = "flex";
+                modalImages = slideshowImages;
+                modalIndex = 0;
+                showModalSlide();
+
+                
+                modalInterval = setInterval(() => {
+                    modalIndex = (modalIndex + 1) % modalImages.length;
+                    showModalSlide();
+                }, 2000);
+            });
+        });
+
+        function showModalSlide() {
+            modalImg.src = modalImages[modalIndex];
+
+            
+            modalDotsContainer.innerHTML = "";
+            modalImages.forEach((_, i) => {
+                const dot = document.createElement("span");
+                dot.classList.add("dot");
+                if (i === modalIndex) dot.classList.add("active");
+                dot.addEventListener("click", () => {
+                    modalIndex = i;
+                    showModalSlide();
+                });
+                modalDotsContainer.appendChild(dot);
+            });
+        }
+
+        
+        modalClose.addEventListener("click", closeModal);
+        modal.addEventListener("click", e => { if (e.target === modal) closeModal(); });
+
+        function closeModal() {
+            modal.style.display = "none";
+            clearInterval(modalInterval);
+        }
+
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000, 
+            easing: 'ease-in-out', 
+            once: false, 
+            offset: 100 
+        });
+    </script>
+</body>
+</html>
+
+
